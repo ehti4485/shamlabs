@@ -1901,3 +1901,9 @@ textarea.form-input::-webkit-resizer { display: none; }
 .link-card strong { display: block; color: var(--white-2); font-weight: 500; }
 .link-card small { color: var(--light-gray-70); font-size: 13px; }
 @media (min-width: 580px) { .link-cards { grid-template-columns: 1fr 1fr; } }
+
+.project-img img.shot { object-position: top center; }
+.contact-links { margin-top: 35px; }
+.form-status { margin-top: 12px; font-size: 14px; color: var(--light-gray-70); min-height: 1.4em; }
+.form-status.ok { color: #7ddc9a; }
+.form-status.err { color: var(--bittersweet-shimmer); }

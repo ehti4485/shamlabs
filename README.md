@@ -23,4 +23,5 @@ If you use a different URL, update the canonical/og URLs in `index.html`, `robot
 
 ## Editing content
 - Everything is in `index.html` (About, Resume, Projects, Contact). Project previews are SVGs in `assets/images/p-*.svg`; replace with real screenshots (same name or update the `<img>` path).
-- Add a public email in the Contact section (see the TODO comment). Fill in Silsilla's details when ready.
+- The contact form posts to Formspree (`https://formspree.io/f/mykvzveg`). The first submission may ask you to confirm the form by email in your Formspree account.
+- Project screenshots are `assets/images/shot-*.webp`.
